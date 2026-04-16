@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Alpha Centauri
+Comment=Sid Meier's Planetary Pack
+Icon=alpha-centauri
+Exec=xdg-launch /opt/alpha-centauri/smacpack -- -w -c
+Path=/opt/alpha-centauri
+Categories=Game;StrategyGame;
